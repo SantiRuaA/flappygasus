@@ -1,0 +1,79 @@
+{
+  "region": {
+    "left": 506,
+    "top": 180,
+    "width": 381,
+    "height": 830
+  },
+  "play_area": {
+    "top_margin_ratio": 0.14,
+    "bottom_margin_ratio": 0.06
+  },
+  "bird": {
+    "enabled": true,
+    "ranges": [
+      {
+        "lower": [
+          0,
+          80,
+          135
+        ],
+        "upper": [
+          14,
+          210,
+          255
+        ]
+      }
+    ],
+    "min_area": 250,
+    "max_area": 8000,
+    "fallback_x_ratio": 0.5,
+    "search_x_min_ratio": 0.15,
+    "search_x_max_ratio": 0.72
+  },
+  "pipe": {
+    "ranges": [
+      {
+        "lower": [
+          7,
+          172,
+          188
+        ],
+        "upper": [
+          31,
+          255,
+          255
+        ]
+      }
+    ],
+    "col_density_threshold": 0.1,
+    "min_pipe_width_px": 14,
+    "min_gap_height_ratio": 0.1,
+    "max_gap_height_ratio": 0.65,
+    "estimated_gap_height_ratio": 0.24,
+    "pass_margin_px": 16
+  },
+  "control": {
+    "action": "click",
+    "key": "space",
+    "click_pos": "center",
+    "move_cursor": true,
+    "cooldown_s": 0.13,
+    "lookahead_s": 0.025,
+    "gravity_px_s2": 1400.0,
+    "target_offset_ratio": 0.26,
+    "top_safety_margin_px": 20,
+    "bottom_safety_margin_px": 12,
+    "flap_rise_px": 65,
+    "moving_pipe_lead_s": 0.13,
+    "idle_target_ratio": 0.5
+  },
+  "hotkeys": {
+    "toggle": "F8",
+    "quit": "F9"
+  },
+  "debug": {
+    "show_preview": true,
+    "preview_scale": 1.0
+  }
+}
